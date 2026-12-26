@@ -1,23 +1,41 @@
 {
-  "name": "아날로그 98",
+  "id": "./",
+  "name": "아날로그 98 — 빈티지 필름 카메라",
   "short_name": "아날로그 98",
-  "start_url": ".",
-  "scope": ".",
+  "description": "실시간 빈티지 필름·인스타 필터 12종, 그레인, 빛번짐, 날짜 스탬프, 3:4 수평계 카메라 앱",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
   "background_color": "#111113",
   "theme_color": "#111113",
+  "categories": [
+    "photo",
+    "photography"
+  ],
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
